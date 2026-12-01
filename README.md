@@ -39,6 +39,9 @@ This repository contains **code only**. Model weights are published on Hugging F
 - **ja-sentiment-v1** — Japanese sentiment classifier (positive / neutral / negative probabilities) trained only on verified synthetic data from commercially clean sources.
   Weights: https://huggingface.co/japan-opendata/ja-sentiment-v1
   About: https://jpopendata.jp/models/ja-sentiment-v1/
+- **ja-asr-filler-clean-v1** — Marks disfluencies (fillers, repetitions, self-repair fragments) in Japanese ASR transcripts and returns their spans for removal.
+  Weights: https://huggingface.co/japan-opendata/ja-asr-filler-clean-v1
+  About: https://jpopendata.jp/models/ja-asr-filler-clean-v1/
 
 More models will be added here as they are released. The full model shelf is at https://jpopendata.jp/models/ (pages in Japanese).
 
